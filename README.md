@@ -49,7 +49,11 @@
 ## الروابط الرسمية | Official Links
 
 - **الموقع الرسمي (Official Website):** https://abdulrahman-alhumaidistore.vercel.app/
-- **إنستغرام الرسمي (Instagram):** [@abod_alhom](https://www.instagram.com/abod_alhom/)
+- **واتساب (WhatsApp):** [+966 53 390 0839](https://wa.me/966533900839)
+- **إكس (X):** [@Abod_alhom](https://x.com/Abod_alhom)
+- **إنستغرام (Instagram):** [@abod_alhom](https://www.instagram.com/abod_alhom?fqnt=MTc2ZHZtdTR6cTViZw==)
+- **سناب شات (Snapchat):** [abod_alhom20](https://www.snapchat.com/add/abod_alhom20?share_id=a6l8ityviOQ&locale=ar-AE)
+- **ثريدز (Threads):** [@abod_alhom](https://www.threads.com/@abod_alhom)
 
 ---
 
