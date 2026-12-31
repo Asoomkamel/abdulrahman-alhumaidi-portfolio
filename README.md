@@ -2,7 +2,7 @@
 
 <img src="assets/portrait.jpg" alt="عبدالرحمن الحميدي | Abdulrahman Alhumaidi" width="160" style="border-radius: 50%;" />
 
-# عبدالرحمن الحميدي | Abdulrahman Alhumaidi
+# المصمم عبدالرحمن الحميدي | Abdulrahman Alhumaidi
 
 ### مصمم منتجات وإكسسوارات سعودي مهتم بالتراث العربي والهوية النجدية
 ### Saudi Product & Accessories Designer Inspired by Arab & Najdi Heritage
