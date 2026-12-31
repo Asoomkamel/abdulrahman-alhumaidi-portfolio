@@ -8,7 +8,6 @@
 ### Saudi Product & Accessories Designer Inspired by Arab & Najdi Heritage
 
 [![Official Portfolio](https://img.shields.io/badge/Official_Portfolio-تصفح_الملف_التعريفي-d0b28d?style=for-the-badge&logo=vercel&logoColor=0A0A0A)](https://abdulrahman-alhumaidistore.vercel.app/)
-[![Folders Gallery](https://img.shields.io/badge/Interactive_Folders-معرض_المجلدات_التفاعلي-1c1c1d?style=for-the-badge)](https://abdulrahman-alhumaidistore.vercel.app/portfolio.html)
 [![Instagram](https://img.shields.io/badge/Instagram-@abod__alhom-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abod_alhom/)
 
 </div>
@@ -21,8 +20,7 @@
 
 **Abdulrahman Alhumaidi (`abdulrahman-alhumaidi`)** is a Saudi Arabian product and accessories designer inspired by Arab heritage, Najdi geometry, palm motifs, and architectural forms. Featured in **Arab News**, his curated portfolio brings together **7 signature collections (146 curated works)**.
 
-👉 **زيارة الملف التعريفي الرسمي (Official Portfolio):** [https://abdulrahman-alhumaidistore.vercel.app/](https://abdulrahman-alhumaidistore.vercel.app/)  
-👉 **معرض المجلدات التفاعلي (Interactive Folders View):** [https://abdulrahman-alhumaidistore.vercel.app/portfolio.html](https://abdulrahman-alhumaidistore.vercel.app/portfolio.html)
+👉 **زيارة الملف التعريفي الرسمي (Official Portfolio):** [https://abdulrahman-alhumaidistore.vercel.app/](https://abdulrahman-alhumaidistore.vercel.app/)
 
 ---
 
@@ -44,14 +42,13 @@
 
 - **قلادة «مذهلة» (Necklace Study):** تصميم قلادة نسائية على هيئة عين تحتضن خريطة المملكة العربية السعودية وتحيط بها أحجار بنفسجية فاتحة — [استعراض العمل](https://abdulrahman-alhumaidistore.vercel.app/#featured).
 - **شيلان كشمير نجدية (Najdi Cashmere Shawls):** مجموعة شتوية تحمل الهوية السعودية النجدية بنقش النخلة والزخارف الهندسية والزهرية — [استعراض المجموعة](https://abdulrahman-alhumaidistore.vercel.app/#c-shawls).
-- **مختارات مقابلة عرب نيوز (Arab News Interview Selection):** عرض تفاعلي كامل للمجلدات المختارة — [فتح معرض المجلدات](https://abdulrahman-alhumaidistore.vercel.app/portfolio.html).
+- **مختارات مقابلة عرب نيوز (Arab News Interview Selection):** عرض كامل لمختارات المعرض — [تصفح المعرض](https://abdulrahman-alhumaidistore.vercel.app/#gallery).
 
 ---
 
 ## الروابط الرسمية | Official Links
 
 - **الموقع الرسمي (Official Website):** https://abdulrahman-alhumaidistore.vercel.app/
-- **معرض المجلدات (Interactive Folders):** https://abdulrahman-alhumaidistore.vercel.app/portfolio.html
 - **إنستغرام الرسمي (Instagram):** [@abod_alhom](https://www.instagram.com/abod_alhom/)
 
 ---
