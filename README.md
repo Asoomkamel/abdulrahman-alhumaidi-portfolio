@@ -4,8 +4,8 @@
 
 # المصمم عبدالرحمن الحميدي | Abdulrahman Alhumaidi
 
-### مصمم منتجات وإكسسوارات سعودي مهتم بالتراث العربي والهوية النجدية
-### Saudi Product & Accessories Designer Inspired by Arab & Najdi Heritage
+### مصمم منتجات وإكسسوارات مهتم بالتراث العربي والهوية النجدية
+### Product & Accessories Designer Inspired by Arab & Najdi Heritage
 
 [![Official Portfolio](https://img.shields.io/badge/Official_Portfolio-تصفح_الملف_التعريفي-d0b28d?style=for-the-badge&logo=vercel&logoColor=0A0A0A)](https://abdulrahman-alhumaidistore.vercel.app/)
 [![Instagram](https://img.shields.io/badge/Instagram-@abod__alhom-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abod_alhom/)
@@ -16,9 +16,9 @@
 
 ## عن المصمم | About the Designer
 
-**عبدالرحمن الحميدي (Abdulrahman Alhumaidi)** مصمم منتجات وإكسسوارات سعودي يستلهم أعماله من **التراث العربي، الزخارف النجدية والهندسية، النخلة، والتفاصيل المعمارية وأشكال الأبراج**، ليحوّلها إلى قطع فاخرة تُستخدم كل يوم: ساعات، مجوهرات، شيلان كشمير نجدية، أكواب وفناجين، مباخر، إكسسوارات، وإنارة. ظهرت مختارات من أعماله في **مقابلة عرب نيوز (Arab News)**.
+**عبدالرحمن الحميدي (Abdulrahman Alhumaidi)** مصمم منتجات وإكسسوارات يستلهم أعماله من **التراث العربي، الزخارف النجدية والهندسية، النخلة، والتفاصيل المعمارية وأشكال الأبراج**، ليحوّلها إلى قطع فاخرة تُستخدم كل يوم: ساعات، مجوهرات، شيلان كشمير نجدية، أكواب وفناجين، مباخر، إكسسوارات، وإنارة. ظهرت مختارات من أعماله في **مقابلة عرب نيوز (Arab News)**.
 
-**Abdulrahman Alhumaidi (`abdulrahman-alhumaidi`)** is a Saudi Arabian product and accessories designer inspired by Arab heritage, Najdi geometry, palm motifs, and architectural forms. Featured in **Arab News**, his curated portfolio brings together **7 signature collections (146 curated works)**.
+**Abdulrahman Alhumaidi (`abdulrahman-alhumaidi`)** is a product and accessories designer inspired by Arab heritage, Najdi geometry, palm motifs, and architectural forms. Featured in **Arab News**, his curated portfolio brings together **7 signature collections (146 curated works)**.
 
 👉 **زيارة الملف التعريفي الرسمي (Official Portfolio):** [https://abdulrahman-alhumaidistore.vercel.app/](https://abdulrahman-alhumaidistore.vercel.app/)
 
